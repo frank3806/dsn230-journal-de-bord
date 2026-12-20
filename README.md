@@ -1,8 +1,8 @@
 # Introduction
 
-Salut, je m'appelle _[Ton nom]_. Après un parcours en design industriel, j'étudie maintenant le design UX à l'ÉTS.
+Salut, je m'appelle Francis Murray. Après un parcours en design industriel, j'étudie maintenant le design UX à l'ÉTS.
 
-_[Ajoute une ou deux phrases : ton expérience avec la programmation et Arduino, tes intérêts.]_
+Je n'avais pas d'expérience avec arduino et coder. Je suis meilleur avec le prototypage et le physique donc ajouter le coding étati un beau défi.
 
 ## Contenu
 

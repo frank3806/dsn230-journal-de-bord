@@ -9,7 +9,7 @@ Moi la team on a fait une rotisserie kebab miniature qui tournais, j'ai des imag
 ## Image du projet / du code
 
 <!-- Dépose ton image dans le dossier images/ et remplace le nom ci-dessous -->
-![Photo ou capture d'écran du cours 3](images/cours-3.jpg)
+![Photo ou capture d'écran du cours 3](images/IMG_5903.jpg)
 
 ## Code (optionnel)
 

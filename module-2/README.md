@@ -7,17 +7,14 @@ L'objectif : prendre du recul sur mon expérience, reconnaître mes apprentissag
 ## 1. Ce que j'ai trouvé le plus intéressant
 
 ### Quelle notion, technique ou expérimentation m'a le plus intéressé ?
-_[Réponse]_
+Le circuit playground et la couture était le plus intéressant
 
 ### Qu'est-ce que j'ai découvert ou appris ?
-_[Réponse]_
+Un peu de tout, arduino, coder, prototyper avec de l'electronique
 
 ### Qu'est-ce qui m'a donné envie d'explorer davantage ?
-_[Réponse]_
+Apprendre à coder et de prototyper plus souvent et trouver des projets
 
-### Illustrations
-<!-- Ajoute des images, captures d'écran ou extraits de code -->
-![Illustration](images/interessant-1.jpg)
 
 ```cpp
 // Extrait de code (optionnel)
@@ -28,17 +25,16 @@ _[Réponse]_
 ## 2. Ce que j'ai trouvé le plus difficile
 
 ### Quelle notion, technique ou expérimentation m'a posé le plus de défis ?
-_[Réponse]_
-
+Langage du code et le transmettre dans le physique, c'était difficile
 ### Qu'est-ce qui m'a semblé difficile à comprendre ou à réaliser ?
-_[Réponse]_
+comment coder et upload pour que ça fonctionne
 
 ### Comment ai-je tenté de surmonter ces difficultés ?
-_[Réponse]_
+regarder des videos youtube et demander les autres pour de l'aide
 
 ### Quelles questions restent en suspens ?
-- _[Question 1]_
-- _[Question 2]_
+Comment coder efficaement sans AI
+C'est quoi la meilleur manière à bien apprendre et améliorer au code.
 
 ### Illustrations (optionnel)
 ![Illustration](images/difficile-1.jpg)
@@ -46,4 +42,5 @@ _[Réponse]_
 ---
 
 ## Pour la suite
-_[Quelles notions aimerais-tu approfondir ou réinvestir dans ton projet final ?]_
+Je veux absolument apprendre plus sur le code et prototyper.
+

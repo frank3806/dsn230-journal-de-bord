@@ -1,12 +1,11 @@
 # Module 1 — Cours 3
 
-**Date du cours :** _[jj mois 2026]_
-**Sujet / exercice :** _[Titre de l'exercice]_
+Octobre 2026 
+**Sujet / exercice : breadboard et esp32
 
 ## Ce que j'ai fait
 
-_[Décris l'exercice réalisé : l'objectif, les étapes, les outils ou composantes utilisés (ex. Arduino, capteur, logiciel…) et le résultat obtenu.]_
-
+Moi la team on a fait une rotisserie kebab miniature qui tournais, j'ai des images pour vous montrer
 ## Image du projet / du code
 
 <!-- Dépose ton image dans le dossier images/ et remplace le nom ci-dessous -->

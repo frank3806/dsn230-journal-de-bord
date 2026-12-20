@@ -1,23 +1,15 @@
 # Module 1 — Cours 1
 
-**Date du cours :** _[jj mois 2026]_
-**Sujet / exercice :** _[Titre de l'exercice]_
+**Date du cours :** _septembre 2026
+**Sujet / exercice :** 
 
 ## Ce que j'ai fait
 
-_[Décris l'exercice réalisé : l'objectif, les étapes, les outils ou composantes utilisés (ex. Arduino, capteur, logiciel…) et le résultat obtenu.]_
-
+Quand il y a trop de bruit, mon circuit playground va jouer la mélodie de With That de Young thug
 ## Image du projet / du code
 
-<!-- Dépose ton image dans le dossier images/ et remplace le nom ci-dessous -->
-![Photo ou capture d'écran du cours 1](images/cours-1.jpg)
 
-## Code (optionnel)
 
-```cpp
-// Colle ici un extrait de ton code, ou supprime cette section
-```
 
-## Absence d'image ou de code (si applicable)
 
-_[Si tu n'as plus le code ni d'image, explique pourquoi. Ex. : « J'ai travaillé dans le même fichier au cours suivant et je n'ai pas sauvegardé cette version. » Sinon, supprime cette section.]_
+J'ai perdu le code et je n'ai pas de photos mais c'était cool. Le bruit n'était pas trop fort malheureusement

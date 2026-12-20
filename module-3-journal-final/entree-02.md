@@ -1,8 +1,7 @@
 # Entrée 02 — _[Titre court]_
 
-**Date :** _[jj mois 2026]_
-**Étape du projet :** _[ex. idéation, premier prototype, tests, assemblage final…]_
-
+**Date :** _[Novembre 2026]_
+Modelisation, impression, et assemblage
 ## Diagrammes
 _[Montre la version actuelle du diagramme et ce qui a changé depuis la précédente. Supprime la section si elle ne s'applique pas.]_
 

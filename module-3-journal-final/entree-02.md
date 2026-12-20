@@ -2,8 +2,6 @@
 
 **Date :** _[Novembre 2026]_
 Modelisation, impression, et assemblage
-## Diagrammes
-_[Montre la version actuelle du diagramme et ce qui a changé depuis la précédente. Supprime la section si elle ne s'applique pas.]_
 
 ![Diagramme](images/entree-02-diagramme.jpg)
 
@@ -13,8 +11,7 @@ _[Explorations visuelles, pistes de conception.]_
 ![Modèle 3D du boîtier et des touches](images/IMG_6100.jpg)
 
 ## Notes de processus
-_[Expérimentations, recherches, observations, réflexions. Ce qui a marché, ce qui n'a pas marché, pourquoi.]_
-
+Les boutons et les keycaps du drumkit s'inséraient bien, un peu trop de jeu entre les boutons, mais ce n'était pas grave vu qu'on a coller à la fin.
 ![Touches imprimées en 3D et essai des matériaux de surface](images/IMG_6101.jpg)
 
 ![Boutons installés et câblés dans le boîtier](images/IMG_6126.jpg)
@@ -22,7 +19,6 @@ _[Expérimentations, recherches, observations, réflexions. Ce qui a marché, ce
 ![Raspberry Pi Pico fixé dans le boîtier](images/IMG_6124.jpg)
 
 ## Contextualisation
-_[Réflexions sur le contexte, l'intention et la pertinence de l'objet ou de l'œuvre.]_
-
+Il fallait resouder les boutons avec un nouveau rasberry pi, parce que les fils connectés se détachaient et ils étaient trop courtes. L'image avec les boutons assemblés est la deuxième essai des boutons soudés au pcb.
 ## Prochaines étapes
-- _[ ]_
+Coller et peinturer est la prochaine étape du projet.
